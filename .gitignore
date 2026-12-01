@@ -1,0 +1,8 @@
+.DS_Store
+node_modules/
+artifacts/
+cache/
+out/
+typechain-types/
+coverage/
+.env
