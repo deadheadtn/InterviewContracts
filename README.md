@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/banner.jpg" alt="InterviewContracts" width="100%" />
+</p>
+
 # InterviewContracts
 
 ![Solidity 0.6.x-0.7.x](https://img.shields.io/badge/Solidity-0.6.x--0.7.x-363636.svg)
